@@ -1,0 +1,68 @@
+[
+  {
+    "id": "zerg_zergling",
+    "faction": "zerg",
+    "name": {
+      "en": "Zergling",
+      "ko": "저글링"
+    },
+    "type": "Core",
+    "model_count": 12,
+    "supply": 1,
+    "points": 140,
+    "stats": {
+      "hp": 1,
+      "armor": "6+",
+      "shield": 0,
+      "speed": "4\""
+    },
+    "description": {
+      "en": "Fast, cheap, and numerous. The ultimate swarming unit.",
+      "ko": "빠르고 저렴하며 숫자가 많습니다. 궁극의 물량 유닛입니다."
+    }
+  },
+  {
+    "id": "zerg_roach",
+    "faction": "zerg",
+    "name": {
+      "en": "Roach",
+      "ko": "바퀴"
+    },
+    "type": "Core",
+    "model_count": 3,
+    "supply": 1,
+    "points": 160,
+    "stats": {
+      "hp": 4,
+      "armor": "4+",
+      "shield": 0,
+      "speed": "4\""
+    },
+    "description": {
+      "en": "Durable frontline unit with rapid regeneration capabilities.",
+      "ko": "빠른 재생 능력을 갖춘 내구성이 강한 최전방 유닛입니다."
+    }
+  },
+  {
+    "id": "zerg_kerrigan",
+    "faction": "zerg",
+    "name": {
+      "en": "Sarah Kerrigan",
+      "ko": "사라 케리건"
+    },
+    "type": "Hero",
+    "model_count": 1,
+    "supply": 1,
+    "points": 240,
+    "stats": {
+      "hp": 8,
+      "armor": "4+",
+      "shield": 0,
+      "speed": "6\""
+    },
+    "description": {
+      "en": "The Queen of Blades, possessing devastating psionic powers.",
+      "ko": "파괴적인 사이오닉 능력을 지닌 칼날 여왕입니다."
+    }
+  }
+]

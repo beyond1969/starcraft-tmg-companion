@@ -1,0 +1,68 @@
+[
+  {
+    "id": "terran_marine",
+    "faction": "terran",
+    "name": {
+      "en": "Marine",
+      "ko": "해병"
+    },
+    "type": "Core",
+    "model_count": 6,
+    "supply": 1,
+    "points": 160,
+    "stats": {
+      "hp": 1,
+      "armor": "5+",
+      "shield": 0,
+      "speed": "4\""
+    },
+    "description": {
+      "en": "The backbone of the Terran infantry, versatile and expendable.",
+      "ko": "테란 보병의 중추이며, 다재다능하고 소모적인 유닛입니다."
+    }
+  },
+  {
+    "id": "terran_marauder",
+    "faction": "terran",
+    "name": {
+      "en": "Marauder",
+      "ko": "불곰"
+    },
+    "type": "Core",
+    "model_count": 2,
+    "supply": 1,
+    "points": 150,
+    "stats": {
+      "hp": 4,
+      "armor": "4+",
+      "shield": 0,
+      "speed": "4\""
+    },
+    "description": {
+      "en": "Heavy armor specialists equipped with Punisher Grenades.",
+      "ko": "응징자 유탄을 장착한 중장갑 전문 유닛입니다."
+    }
+  },
+  {
+    "id": "terran_raynor",
+    "faction": "terran",
+    "name": {
+      "en": "Jim Raynor",
+      "ko": "짐 레이너"
+    },
+    "type": "Hero",
+    "model_count": 1,
+    "supply": 1,
+    "points": 230,
+    "stats": {
+      "hp": 8,
+      "armor": "4+",
+      "shield": 0,
+      "speed": "7\""
+    },
+    "description": {
+      "en": "Legendary rebel commander providing powerful buffs and tactical support.",
+      "ko": "강력한 버프와 전술적 지원을 제공하는 전설적인 반란군 사령관입니다."
+    }
+  }
+]

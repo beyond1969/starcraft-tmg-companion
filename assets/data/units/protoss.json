@@ -1,0 +1,68 @@
+[
+  {
+    "id": "protoss_zealot",
+    "faction": "protoss",
+    "name": {
+      "en": "Zealot",
+      "ko": "광전사"
+    },
+    "type": "Core",
+    "model_count": 3,
+    "supply": 2,
+    "points": 180,
+    "stats": {
+      "hp": 4,
+      "armor": "5+",
+      "shield": 3,
+      "speed": "4/7\""
+    },
+    "description": {
+      "en": "Fearless frontline warriors protected by energy shields.",
+      "ko": "에너지 보호막으로 보호받는 용감한 최전방 전사들입니다."
+    }
+  },
+  {
+    "id": "protoss_stalker",
+    "faction": "protoss",
+    "name": {
+      "en": "Stalker",
+      "ko": "추적자"
+    },
+    "type": "Elite",
+    "model_count": 1,
+    "supply": 1,
+    "points": 180,
+    "stats": {
+      "hp": 6,
+      "armor": "4+",
+      "shield": 3,
+      "speed": "4/8\""
+    },
+    "description": {
+      "en": "Mobile walker units capable of short-range teleportation.",
+      "ko": "단거리 텔레포트 능력을 갖춘 기동형 워커 유닛입니다."
+    }
+  },
+  {
+    "id": "protoss_artanis",
+    "faction": "protoss",
+    "name": {
+      "en": "Hierarch Artanis",
+      "ko": "신관 아르타니스"
+    },
+    "type": "Hero",
+    "model_count": 1,
+    "supply": 1,
+    "points": 250,
+    "stats": {
+      "hp": 8,
+      "armor": "4+",
+      "shield": 4,
+      "speed": "7\""
+    },
+    "description": {
+      "en": "The leader of the Daelaam, inspiring his forces with powerful auras.",
+      "ko": "강력한 오라로 군대를 고취시키는 델람의 지도자입니다."
+    }
+  }
+]
