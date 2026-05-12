@@ -1,0 +1,72 @@
+--- Page 1 ---
+By RAFP ARIS - v 1.0Ma r inecoreS H L D-S P D4 / 7E V A5 +A R M5 +H P2S I Z E2M o d e l s / S u p p l y1-3
+04-6
+17- 9
+2Ma r au d e rcoreS H L D-S P D4 / 7E V A6 +A R M4 +H P5S I Z E2M o d e l s / S u p p l y1- 1
+02- 2
+13 - 4
+2Movement PhaseStimp ackActive 1CPThis Unit suf fers NON-LETHAL  DAMAGE (2). This Unit gains BUFF Speed (3). Additionally , its C-14 
+Rifle and all Close Combat W eapons gain PRECISION (3).Assault PhaseMovement PhaseStimp ackActive 1CPThis Unit suf fers NON-LETHAL  DAMAGE (2). This Unit gains BUFF Speed (3). Additionally , its q uad K 12 
+Rifle and all Close Combat W eapons gain PRECISION (2).Assault PhaseC-14 rifle RNG
+12TGT
+AllRoA
+2HIT
+3+SURGE
+LightS.DIE
+D3DMG
+1KEYWORD: -Combat PhaseStrikeRNG
+ETGT
+GroundRoA
+1HIT
+5+SURGE
+-S.DIE
+-DMG
+1KEYWORD: -Q uad K12RNG
+12TGT
+GroundRoA
+3HIT
+3+SURGE
+Ar m our e dS.DIE
+D3DMG
+1KEYWORD: PIERCE  Armoured (2)Concu s i v e Shell sR eaction 1CPWhen an Enemy de c lares a Charge against a Friendly Unit Within 8" , that Enemy gains DEBUFF Speed 
+(2).Combat PhaseStrikeRNG
+ETGT
+GroundRoA
+2HIT
+4 +SURGE
+-S.DIE
+-DMG
+1KEYWORD: -
+T AGS: Biological, Light , GroundMa r inecoreM o d e l s / S u p p l y1-3
+04-6
+17- 9
+2Movement PhaseCom b a t ShieldUpgr a d eActive 1CPThis Unit is al w ays eligible to ma k e an Evade Roll against any Close Combat Atta ck  targeting it and 
+any Damage from an Enemy Spe c ial Ability .Assault PhaseAGG-12 Upgr a d eF OR C-14 RifleRNG
+12TGT
+GroundRoA
+2HIT
+3+SURGE
+Ar m our e dS.DIE
+D3DMG
+1KEYWORD: LONG  RA NG E ( 18" ) ,   S PECIA L I STRocket LauncherUpgr a d eF OR -RNG
+12TGT
+AllRoA
+4HIT
+3+SURGE
+-S.DIE
+-DMG
+1KEYWORD: I ND IREC T  F IRE ,   LONG  RA NG E ( 18" ) ,   S I D EAR M,   S PECIA L I STSlugthro w erUpgr a d ePassiveWhen this Unit ma k es a Ranged Atta ck  w ith a C-14 Rifle and the target is Within 8" , that w eapon gains 
+ANTI-E V ADE (1).Grenade s  - F ragUpgr a d ePassiveWhen this Unit ma k es a Ranged Atta ck  w ith a C-14 Rifle and the target is Within 8" , that w eapon ’ s S 
+Di c e is repla c ed by D 6 .Combat PhaseBa y onetF OR StrikeRNG
+ETGT
+GroundRoA
+2HIT
+5+SURGE
+-T AGS: Biological, Light , GroundT AGS:  Armoured, Biological, GroundMa r au d e rcoreS H L D-S P D4 / 7E V A5 +A R M5 +H P2S I Z E2
+S.DIE
+-Upgr a d eDMG
+1T AGS:  Armoured, Biological, GroundAn y  PhaseKinetic F oamUpgr a d ePassiveIn c rease this Unit ' s Hit Points c hara c teristi c  by 1.Veteran of T ar s oni sUpgr a d ePassiveWhile this Unit is Within 3 "  of a Mission Mar k er , its Armour c hara c teristi c  is in c reased by 1.Assault PhaseLa s er T argeting S y s tem sUpgr a d ePassiveThis Unit ’ s Q uad K 12 w eapon gains LONG RANGE (1 6 " ).S H L D-S P D4 / 7E V A6 +A R M4 +H P5S I Z E2M o d e l s / S u p p l y1- 1
+02- 2
+13 - 4
+2
+
